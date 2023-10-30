@@ -8,7 +8,7 @@ In diesem Abschnitt werden die fundamentalen Funktionen erläutert, die von der 
 ### Anmeldung
 Für eine einfache Anmeldung wird auf ein konventionelles Passwortsystem verzichtet. Stattdessen werden folgende Methoden zum Login angeboten. Es kann eingerichtet werden, dass mehrere Methoden für ein Konto genutzt werden kann.
 
-Die primäre Anmeldemöglichkeit erfolgt über ein Multifaktor-Authentifizierung[[#17](../issues/17)]. Dabei kümmert sich der Computer um die Authentifizierung. Es werden folgende Möglichkeiten unterstützt:
+Die primäre Anmeldemöglichkeit erfolgt über ein Multifaktor-Authentifizierung[[#16](../issues/16)]. Dabei kümmert sich der Computer um die Authentifizierung. Es werden folgende Möglichkeiten unterstützt:
 
  - FaceID
  - Fingerabdruck
