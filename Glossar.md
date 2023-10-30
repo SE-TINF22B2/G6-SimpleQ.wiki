@@ -1,7 +1,15 @@
-> ``SimpleQs`` sind die Nutzer der Plattformen, die aktiv in den Diskussionen teilnehmen und sowohl Fragen als auch Antworten schreiben.
+> ``User`` sind die registrierten und unregistrierten Benutzer der Plattformen, die aktiv an der Plattform teilnehmen.
+    ``Guest User`` sind unregistrierte User
+    ``Registered User`` sind registrierte User
+    ``Pro User`` sind registrierte User in der Premiumvariante
 
-> ```SimpleTrust``` Punkte, die die Bewertung eines einzelnen SimpleQs anzeigen. (Berechnung derzeit noch ungewiss)
+> ``SimpleQ`` ist eine von einem User gestellte Frage mit den Antworten
 
-> ``SimpleStreak`` Ranganzeige, die Aktivität des jeweiligen SimpleQs angibt. Nach dem Überschreiten jeweiliger Grenzwerte steigt der ```SimpleQ``` in einer Liga auf. Durch voranschreiten der Zeit verliert der ```SimpleQ``` seinen Aktivitätsscore. Bei unterschreiten der Grenzwerte steigt der ```SimpleQ``` in der Liga ab.
+> ``SimpleTrust`` Punkte, die die Bewertung (Expertenstatus) eines einzelnen Users anzeigen. (Berechnung derzeit noch ungewiss)
 
-> ```Kontenmodell``` Beschreibung, welche Produktvariante der ``SimpleQ`` nutzt. Es gibt "Gast Nutzer", "Registrierter Nutzer" und "Premium Nutzer".
+> ``SimpleScore`` ist ein Maß für die Aktivität eines ``Registered User`` oder ``Pro User`` 
+
+> ``Kontenmodell`` Beschreibung, welche Produktvariante der ``User`` nutzt.
+
+> ``AutoA`` ist eine von einer externen Schnittstelle automatisch generierten Antwort.
+> ``UserA`` ist eine von einem ``Registered User`` oder ``Pro User`` erstellte Antwort.
