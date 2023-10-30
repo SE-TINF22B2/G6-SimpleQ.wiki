@@ -13,3 +13,5 @@
 
 > ``AutoA`` ist eine von einer externen Schnittstelle automatisch generierten Antwort.
 > ``UserA`` ist eine von einem ``Registered User`` oder ``Pro User`` erstellte Antwort.
+
+> ``Tag`` verleiht die Möglickhkeit einer Frage in eine bestimmte Kategorie zuordnen
