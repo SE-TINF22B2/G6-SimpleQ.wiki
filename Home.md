@@ -4,6 +4,6 @@ Hier findet Ihr Informationen zu unserem Projekt.
 Dabei werden die wichtigsten Bereiche 
 
 Aktuell gehört dazu das: 
-- [Glossar](./Glossar.md) `beinhaltet Begriffe, die für das Verständis unserer Platform relevant sind.`
-- (wird erweitert)
+- [Glossar](Glossar) `beinhaltet Begriffe, die für das Verständis unserer Platform relevant sind.`
+- (wird)
 
