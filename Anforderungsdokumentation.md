@@ -38,3 +38,14 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 
 Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
 
+### Antworten
+Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Registered User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
+
+Generell können Fragen nur von Registered oder Pro Usern beantwortet werden. [[#18](../issues/18)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
+
+Für den Registered und Pro User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Folgende externe Schnittstellen sind geplant:
+
+- Die openAI Schnittstelle ermöglicht innerhalb weniger Sekunden eine direkte Antwort auf die Frage zu bekommen. Diese automatisch generierte Antwort soll besonders hervorgehoben werden. Die Wahl des AI Models ist jedoch nicht festgelegt, da bei der Wahl eines Modells der Preis, als auch die Qualität der generierten Antwort eine Rolle spielt. Somit ist diesbezüglich eine gewisse Flexibilität bei der Implementierung entscheidend. [[#13](../issues/13)]
+
+- Für Pro User soll es möglich sein auch eine externe Schnittstelle für mathematische Frage nutzen zu können. Hierfür wird die Wolfram Alpha Schnittstelle verwendet. Da Wolphram Alpha ein weltweit anerkannter Online-Service ist, welcher komplexe algorithmische Berechnungen lösen kann, empfiehlt sich die Nutzung. [[#9](../issues/9)]
+
