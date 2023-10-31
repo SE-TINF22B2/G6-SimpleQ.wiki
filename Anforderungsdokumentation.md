@@ -37,3 +37,6 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 - Wiederholungsschutz: Um wiederkehrende Fragen zu vermeiden, wird anhand von Schlagwörtern überprüft, ob eine ähnliche Frage bereits existiert. Sollte dies der Fall sein, erscheint eine Warnung, ob diese wirklich veröffentlicht werden soll. Ähnliche Fragen werden dem User vorgeschlagen. Wird die Frage trotzdem veröffentlicht, wird die Frage als redundant gekennzeichnet. [[#33](../issues/33)]
 
 Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
+
+
+Das ist ein test
