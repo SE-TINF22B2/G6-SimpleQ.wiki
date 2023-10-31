@@ -1,3 +1,5 @@
+![thumbnail_simpleQ](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/116595379/d8facec7-6b70-44be-a420-8b568efdf0f3)
+
 Willkommen auf dem Wiki des **SimpleQ** Projekts der SimplePeople.
 
 Hier sind alle Informationen bis ins kleinste Detail dokumentiert, um das Nutzerverständnis maximal zu fördern.
