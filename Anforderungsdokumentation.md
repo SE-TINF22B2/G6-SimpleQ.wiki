@@ -26,7 +26,7 @@ Für Github-User wird die Anmeldeoption über den Github-Account angeboten [[#17
 ### Frageerstellung
 Jeder User kann eine Frage Erstellen. Diese kann von externen Schnittstellen, sowie von Registered und Pro Usern beantwortet werden.
 
-Die Frage besteht aus einem Title und einen detailierteren Beschreibung.
+Die Frage besteht aus einem Title und einer detaillierten Beschreibung.
 
 Jede Frage muss mit einem oder bis zu 5 Tags versehen werden. Anhand dieser kann die Frage später kategorisiert und von Usern gefunden werden. [[#23](../issues/23)]
 
