@@ -66,3 +66,35 @@ Für den Registered und Pro User wird die Möglichkeit geboten Antworten von ext
 
 <hr/>
 
+### SimpleQ-Rollen
+
+Jede Antwort die auf eine Frage gegeben wurde, kann von jedem Nutzer mit einem Account bewertet werden. Hier werden die Bewertungsmöglichkeiten "Daumen hoch" und "Daumen runter" bereitgestellt, um der Antwort zuzustimmen oder zu widersprechen. [[#NIL](../issues/NIL)] Somit kann ein User mit einem Account Punkte bekommen oder Punkte von seinem Punktestand verlieren. Je nach Punktestand wird der User einem anderen Level zugeordnet. Dieses Level bildet für andere User den Erfahrungsstand wieder und eventuell auch über die Vertrauenswürdigkeit des Antwortenschreibers.
+
+Folgende Level sind zu erreichen: [[#15](../issues/15)]
+
+- Regelmäßige Aktivität
+- Aktive Teilnehmer
+- Status Level
+
+
+### SimpleQuests
+
+Notiz: Wir müssen klären, wie die Quests aufgebaut sind, wie viele Punkte man 
+
+### Profil des Nutzers
+
+Notiz: Hier soll genauer erklärt werden, was der Punktestand soll. Und ob der für andere Sichtbar ist. Eventuell kann man noch in einem Diagramm anzeigen wie aktiv man ist. Können wir noch besprechen, was da alles rein soll.
+
+
+<hr/>
+<hr/>
+
+## Nicht Funktionale Anforderungen
+
+### Allgemeine Anforderungen
+
+Kurze Notiz(evtl. für Tom und Joshua):
+- englisch/deutsch
+- starken Fokus auf Sicherheit (Missbrauch der openAI API)
+- Angenehmes Nutzungsgefühl (inkl. keine anstößigen Inhalten => Jugendschutz)
+- 
