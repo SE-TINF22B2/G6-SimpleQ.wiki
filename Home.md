@@ -1,4 +1,4 @@
-Willkommen auf dem Wiki von dem SimpleQ Projekt der SimplePeople.
+Willkommen auf dem Wiki des *SimpleQ* Projekts der SimplePeople.
 
 Hier findet Ihr Informationen zu unserem Projekt.
 Dabei werden die wichtigsten Bereiche 
