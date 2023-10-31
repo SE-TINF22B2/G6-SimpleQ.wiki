@@ -51,3 +51,5 @@ Für den Registered und Pro User wird die Möglichkeit geboten Antworten von ext
 
 - Für Pro User soll es möglich sein auch eine externe Schnittstelle für mathematische Frage nutzen zu können. Hierfür wird die Wolfram Alpha Schnittstelle verwendet. Da Wolphram Alpha ein weltweit anerkannter Online-Service ist, welcher komplexe algorithmische Berechnungen lösen kann, empfiehlt sich die Nutzung. [[#9](../issues/9)]
 
+<hr/>
+
