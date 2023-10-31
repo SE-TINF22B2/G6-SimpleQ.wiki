@@ -38,5 +38,3 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 
 Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
 
-
-Das ist ein test
