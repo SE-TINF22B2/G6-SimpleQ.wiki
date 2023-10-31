@@ -43,7 +43,7 @@ Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch 
 ### Antworten
 Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Registered User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
 
-Generell können Fragen nur von Registered oder Pro Usern beantwortet werden. [[#18](../issues/18)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
+Generell können Fragen nur von Registered oder Pro Usern beantwortet werden. [[#19](../issues/19)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
 
 Für den Registered und Pro User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Folgende externe Schnittstellen sind geplant:
 
