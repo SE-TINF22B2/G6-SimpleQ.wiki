@@ -40,6 +40,19 @@ Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch 
 
 <hr/>
 
+### Frage suchen
+
+Jedem User sollte es möglich sein nach Fragen zu suchen. Hierfür gibt es die Filtermöglichkeiten nach Schlagworten oder nach Tags zu filtern, welche bei der Fragestellung als Kategorie hinzugefügt wurde.[[#18](../issues/18)]
+
+<hr/>
+
+### Favorisierung von Fragen
+
+Falls ein User bestimmte Fragen sich merken möchte, kann die Frage Favorisiert werden. So ist sie jederzeit einer Liste abgespeichert. Für dieses Feature ist eine Registrierung nötig. [[#31](../issues/31)]
+Jedoch ist die Anzahl der favorisierten Fragen bei einem Registered User begrenzt, während ein Pro User beliebig viele Fragen speichern kann. [[#NIL](../issues/NIL)]
+
+<hr/>
+
 ### Antworten
 Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Registered User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
 
