@@ -38,6 +38,8 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 
 Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
 
+<hr/>
+
 ### Antworten
 Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Registered User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
 
