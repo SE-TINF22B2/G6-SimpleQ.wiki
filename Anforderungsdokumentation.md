@@ -24,7 +24,7 @@ Für Github-User wird die Anmeldeoption über den Github-Account angeboten [[#17
 <hr/>
 
 ### Frageerstellung
-Jeder User kann eine Frage Erstellen. Diese kann von externen Schnittstellen, sowie von Registered und Pro Usern beantwortet werden.
+Jeder User kann eine Frage Erstellen. Diese kann von externen Schnittstellen, sowie registrierten Usern beantwortet werden. Jede selbst erstellte Frage wird automatisch abgespeichert und ist dem Autor jederzeit zugänglich. [[#31](../issues/31)]
 
 Die Frage besteht aus einem Title und einer detaillierten Beschreibung.
 
@@ -36,7 +36,7 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 - Blacklist: Die Frage wird auf anstößige Inhalte überprüft, um ein Nutzerfreundliches Klima zu gewährleisten. Dazu werden anstößige Schlagwörter in einer Liste gespeichert. Falls eine Frage eine dieser Schlagwörter enthält, ist diese nicht zulässig. [[#26](../issues/26)]
 - Wiederholungsschutz: Um wiederkehrende Fragen zu vermeiden, wird anhand von Schlagwörtern überprüft, ob eine ähnliche Frage bereits existiert. Sollte dies der Fall sein, erscheint eine Warnung, ob diese wirklich veröffentlicht werden soll. Ähnliche Fragen werden dem User vorgeschlagen. Wird die Frage trotzdem veröffentlicht, wird die Frage als redundant gekennzeichnet. [[#33](../issues/33)]
 
-Die Erstellung von Fragen ist nicht nur Registered Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
+Die Erstellung von Fragen ist nicht nur Normal Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
 
 <hr/>
 
@@ -48,17 +48,17 @@ Jedem User sollte es möglich sein nach Fragen zu suchen. Hierfür gibt es die F
 
 ### Favorisierung von Fragen
 
-Falls ein User bestimmte Fragen sich merken möchte, kann die Frage Favorisiert werden. So ist sie jederzeit einer Liste abgespeichert. Für dieses Feature ist eine Registrierung nötig. [[#31](../issues/31)]
-Jedoch ist die Anzahl der favorisierten Fragen bei einem Registered User begrenzt, während ein Pro User beliebig viele Fragen speichern kann. [[#NIL](../issues/NIL)]
+Falls ein registrierter User sich bestimmte Fragen merken möchte, kann dieser Fragen favorisieren. So ist sie jederzeit in einer Liste abgespeichert. Für dieses Feature ist eine Registrierung nötig.
+Jedoch ist die Anzahl der favorisierten Fragen bei einem Normal User begrenzt, während ein Pro User beliebig viele Fragen speichern kann. [[#44](../issues/44)]
 
 <hr/>
 
 ### Antworten
-Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Registered User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
+Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Normal User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
 
-Generell können Fragen nur von Registered oder Pro Usern beantwortet werden. [[#19](../issues/19)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
+Generell können Fragen nur von registrierten Usern beantwortet werden. [[#19](../issues/19)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
 
-Für den Registered und Pro User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Folgende externe Schnittstellen sind geplant:
+Für den registrierten User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Folgende externe Schnittstellen sind geplant:
 
 - Die openAI Schnittstelle ermöglicht innerhalb weniger Sekunden eine direkte Antwort auf die Frage zu bekommen. Diese automatisch generierte Antwort soll besonders hervorgehoben werden. Die Wahl des AI Models ist jedoch nicht festgelegt, da bei der Wahl eines Modells der Preis, als auch die Qualität der generierten Antwort eine Rolle spielt. Somit ist diesbezüglich eine gewisse Flexibilität bei der Implementierung entscheidend. [[#13](../issues/13)]
 
