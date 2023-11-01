@@ -101,4 +101,4 @@ Kurze Notiz(evtl. für Tom und Joshua):
 - englisch/deutsch
 - starken Fokus auf Sicherheit (Missbrauch der openAI API)
 - Angenehmes Nutzungsgefühl (inkl. keine anstößigen Inhalten => Jugendschutz)
-- 
+- verschlüsselte Verbindung
