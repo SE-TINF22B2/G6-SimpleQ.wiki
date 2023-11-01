@@ -16,4 +16,4 @@
 
 > ``Tag`` verleiht die Möglickhkeit einer Frage in eine bestimmte Kategorie zuordnen
 
-> ``Like/Dislike`` Fragen und Antworten können positiv mit einem Daumen nach oben (Like) und negativ mit einem Daumen nach unten (Dislike) bewertet werden.
+> ``Like/Dislike`` Fragen und Antworten können positiv mit einem Daumen nach oben 👍(Like) und negativ mit einem Daumen nach unten 👎(Dislike) bewertet werden.
