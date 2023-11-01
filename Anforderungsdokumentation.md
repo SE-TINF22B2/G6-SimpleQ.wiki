@@ -58,7 +58,7 @@ Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von 
 
 Generell können Fragen nur von registrierten Usern beantwortet werden. [[#19](../issues/19)] Hierbei handelt es sich zu einem um eine Sicherheitsmaßnahme, um Spam-Posts oder irrelevanten Content auf der Plattform zu reduzieren. Zum anderen sollen User dazu angeregt werden sich zu registrieren.
 
-Für den registrierten User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Folgende externe Schnittstellen sind geplant:
+Für den registrierten User wird die Möglichkeit geboten Antworten von externen Schnittstellen zu erhalten. Diese werden besonders graphisch hervorgehoben. [[#45](../issues/45)] Folgende externe Schnittstellen sind geplant:
 
 - Die openAI Schnittstelle ermöglicht innerhalb weniger Sekunden eine direkte Antwort auf die Frage zu bekommen. Diese automatisch generierte Antwort soll besonders hervorgehoben werden. Die Wahl des AI Models ist jedoch nicht festgelegt, da bei der Wahl eines Modells der Preis, als auch die Qualität der generierten Antwort eine Rolle spielt. Somit ist diesbezüglich eine gewisse Flexibilität bei der Implementierung entscheidend. [[#13](../issues/13)]
 
