@@ -3,7 +3,7 @@
     ``Normal User`` sind registrierte User
     ``Pro User`` sind registrierte User in der Premiumvariante
 
-> ´´registrierter User´´ ein Normal User oder ein Pro User
+> ``registrierter User`` ein Normal User oder ein Pro User
 
 > ``SimpleQ`` ist eine von einem User gestellte Frage mit den Antworten
 
