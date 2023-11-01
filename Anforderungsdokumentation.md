@@ -64,22 +64,31 @@ Für den Registered und Pro User wird die Möglichkeit geboten Antworten von ext
 
 - Für Pro User soll es möglich sein auch eine externe Schnittstelle für mathematische Frage nutzen zu können. Hierfür wird die Wolfram Alpha Schnittstelle verwendet. Da Wolphram Alpha ein weltweit anerkannter Online-Service ist, welcher komplexe algorithmische Berechnungen lösen kann, empfiehlt sich die Nutzung. [[#9](../issues/9)]
 
+Falls die gestellte Frage einem User gefällt kann die Frage mit einem "Like" oder "Dislike" bewertet werden. [[#42](../issues/42)]
+
 <hr/>
 
 ### Expertensystem
 
-Jede Antwort die auf eine Frage gegeben wurde, kann von jedem Nutzer mit einem Account bewertet werden. Hier werden die Bewertungsmöglichkeiten "Daumen hoch" und "Daumen runter" bereitgestellt, um der Antwort zuzustimmen oder zu widersprechen. [[#](../issues/NIL)] Durch mehrfach gutbewertete Antworten kann der Autor der Antwort zu einem Experten in dieser Kategorie werden. Man kann Experte für mehrere Kategorien werden. Der Expertenstatus ist in den Antworten für jeden User sichtbar, wodurch die Vertrauenswürdigkeit dieser verbessert wird. [[#15](../issues/15)]
+Jede Antwort die auf eine Frage gegeben wurde, kann von jedem Nutzer mit einem Account bewertet werden. Hier werden die Bewertungsmöglichkeiten "Like" und "Dislike" bereitgestellt, um der Antwort zuzustimmen oder zu widersprechen. [[#39](../issues/39)] Durch mehrfach gutbewertete Antworten kann der Autor der Antwort zu einem Experten in dieser Kategorie werden. Man kann Experte für mehrere Kategorien werden. Der Expertenstatus ist in den Antworten für jeden User sichtbar, wodurch die Vertrauenswürdigkeit dieser verbessert wird. [[#15](../issues/15)]
 
 
+### Aktivitätsstatus
 
-### SimpleQuests
+Alle registrierten User haben einen Aktivitätsstatus, welcher beschreibt, wie häufig ein User auf der Plattform ist. Dafür wird die Aktivität auf einen Punktestand abgebildet. Für bestimmte Intervalle gibt es unterschiedliche Medaillen(Bronze, Silber, Gold), die für andere User sichtbar sind. [[#40](../issues/40)]
 
-Notiz: Wir müssen klären, wie die Quests aufgebaut sind, wie viele Punkte man 
+Der Aktivitätsstatus wird durch das Erstellen und Beantworten von Fragen erhöht. [[#41](../issues/41)] Zusätzlich werden wöchentliche Quests angeboten, durch die der Punktestand erhöht werden kann. [[#34](../issues/34)]
+
 
 ### Profil des Nutzers
 
-Notiz: Hier soll genauer erklärt werden, was der Punktestand soll. Und ob der für andere Sichtbar ist. Eventuell kann man noch in einem Diagramm anzeigen wie aktiv man ist. Können wir noch besprechen, was da alles rein soll.
+Jeder User hat ein eigenes Profil. In diesem werden ihm folgende Informationen angezeigt: [[#43](../issues/43)]
 
+- Username
+- Registrierungsmöglichkeiten ändern
+- Aktivitätsstatus(Medaille und Punktestand)
+- Expertenstatus
+- Übersicht über gestellte Fragen, Antworten, etc
 
 <hr/>
 <hr/>
