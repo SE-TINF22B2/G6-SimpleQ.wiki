@@ -22,7 +22,7 @@ Die primäre Anmeldemöglichkeit erfolgt über ein Multifaktor-Authentifizierung
  - PIN
  - Sicherheitsschlüssel
 --->
-Falls eine Anmeldung über MFA nicht möglich ist, kann ein bereits vorhandener Google Account für die Anmeldung genutzt werden [[#10](../issues/10)].
+Falls eine passwortlose Anmeldung nicht möglich ist, kann ein bereits vorhandener Google Account für die Anmeldung genutzt werden [[#10](../issues/10)].
 
 Als weitere Anmeldemöglichkeit wird die Anmeldung mit einer Apple-ID angeboten [[#11](../issues/11)].
 
