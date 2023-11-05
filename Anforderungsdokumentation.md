@@ -3,25 +3,32 @@
 ## Funktionale Anforderungen
 In diesem Abschnitt werden die fundamentalen Funktionen erläutert, die von der Anwendung SimpleQ bereitgestellt werden sollen. Zur Erfüllung der Benutzerbedürfnisse werden anschließend die spezifischen Anforderungen erklärt.
 
-<hr/>
+-----
 
 ### Anmeldung
-Für eine einfache Anmeldung wird auf ein konventionelles Passwortsystem verzichtet. Stattdessen werden folgende Methoden zum Login angeboten. Es kann eingerichtet werden, dass mehrere Methoden für ein Konto genutzt werden kann.
+Das System soll mehrere Anmeldemöglichkeiten anbieten.
 
-Die primäre Anmeldemöglichkeit erfolgt über ein Multifaktor-Authentifizierung [[#16](../issues/16)]. Dabei kümmert sich der Computer um die Authentifizierung. Es werden folgende Möglichkeiten unterstützt:
+Vom System muss ein passwortlose Anmeldung implementiert werden. [[#16](../issues/16)] 
+Ein konventionelles Passwortsystem wird nicht angeboten.
+Die Nutzung unsicherer oder mehrfach verwendeter Passwörter durch User soll hierdurch vermieden werden.
+
+
+
+<!--
+Die primäre Anmeldemöglichkeit erfolgt über ein Multifaktor-Authentifizierung . Dabei kümmert sich der Computer um die Authentifizierung. Es werden folgende Möglichkeiten unterstützt:
 
  - FaceID
  - Fingerabdruck
  - PIN
  - Sicherheitsschlüssel
-
+--->
 Falls eine Anmeldung über MFA nicht möglich ist, kann ein bereits vorhandener Google Account für die Anmeldung genutzt werden [[#10](../issues/10)].
 
 Als weitere Anmeldemöglichkeit wird die Anmeldung mit einer Apple-ID angeboten [[#11](../issues/11)].
 
 Für Github-User wird die Anmeldeoption über den Github-Account angeboten [[#17](../issues/17)].
 
-<hr/>
+---
 
 ### Frageerstellung
 Jeder User kann eine Frage Erstellen. Diese kann von externen Schnittstellen, sowie registrierten Usern beantwortet werden. Jede selbst erstellte Frage wird automatisch abgespeichert und ist dem Autor jederzeit zugänglich. [[#31](../issues/31)]
@@ -38,20 +45,20 @@ Vor dem Veröffentlichen einer Frage wird diese auf drei Aspekte überprüft.
 
 Die Erstellung von Fragen ist nicht nur Normal Usern möglich, sondern auch Guest Usern. [[#28](../issues/28)]
 
-<hr/>
+---
 
 ### Frage suchen
 
 Jedem User sollte es möglich sein nach Fragen zu suchen. Hierfür gibt es die Filtermöglichkeiten nach Schlagworten oder nach Tags zu filtern, welche bei der Fragestellung als Kategorie hinzugefügt wurde.[[#18](../issues/18)]
 
-<hr/>
+---
 
 ### Favorisierung von Fragen
 
 Falls ein registrierter User sich bestimmte Fragen merken möchte, kann dieser Fragen favorisieren. So ist sie jederzeit in einer Liste abgespeichert. Für dieses Feature ist eine Registrierung nötig.
 Jedoch ist die Anzahl der favorisierten Fragen bei einem Normal User begrenzt, während ein Pro User beliebig viele Fragen speichern kann. [[#44](../issues/44)]
 
-<hr/>
+---
 
 ### Antworten
 Die erstellte Frage eines Users soll entweder von anderen Nutzern oder auch von einer externen Schnittstellen beantwortet werden. Je nach Accounttype (Guest User, Normal User, Pro User) unterscheiden sich die Antwortmöglichkeiten.
@@ -66,7 +73,7 @@ Für den registrierten User wird die Möglichkeit geboten Antworten von externen
 
 Falls die gestellte Frage einem User gefällt kann die Frage mit einem "Like" oder "Dislike" bewertet werden. [[#42](../issues/42)]
 
-<hr/>
+---
 
 ### Expertensystem
 
@@ -90,8 +97,10 @@ Jeder User hat ein eigenes Profil. In diesem werden ihm folgende Informationen a
 - Expertenstatus
 - Übersicht über gestellte Fragen, Antworten, etc
 
-<hr/>
-<hr/>
+
+---
+---
+
 
 ## Nicht Funktionale Anforderungen
 
