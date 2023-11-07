@@ -4,6 +4,10 @@ In diesem Dokument wird beschrieben, wie in diesem Projekt die Github mechanisme
 ## Umgang mit Issues
 Anforderungen werden in der [Anforderungsdokumentation](https://github.com/orgs/SE-TINF22B2/projects/11/views/6) als Übersicht gruppiert.
 Einzelne Arbeitsschritte werden in der [Übersicht](https://github.com/orgs/SE-TINF22B2/projects/18) angezeigt.
+grob im Anforderungsdokument -> genauer im Issue mit Abnahmekriterien -> Arbeitspakete
+
+## Statusreports
+In den Discussions
 
 ### Projektteilnehmer:
 |Person|Rolle|
