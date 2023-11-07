@@ -4,35 +4,6 @@ Die Frageplattform SimpleQ liefert durch automatische KI-Antworten schneller Ant
 Eine hohe Nutzerinteraktivität wird durch Expertenantworten ermöglicht. 
 Insgesamt ist SimpleQ eine hybride Plattform zwischen benutzergenerierten und durch künstliche Intelligenz generierten Inhalt. 
 
-### Projektteilnehmer:
-|Person|Rolle|
-|---|---|
-|Dr. Roland Schätzle| Auftraggeber|
-|Joshua Slaar|Projektmanagement, Backendentwicklung|
-|Tom Schütt|Projektmanagement, Authentifizierung, Schnittstelle, (Frontend)|
-|Benjamin Loidl|Frontendentwicklung, Schnittstelle|
-|Manuel Brauneis|Externe APIs, Backendentwicklung|
-|Leonard Michalsky|Datenbankdesign, Backendentwicklung|
-
-Rollen der Teilnehmer werden ggf. aktualisiert.
-
-## Aufbauvorgabe des Auftraggebers
-Der Aufbau umfasst eine Weboberfläche, einen Server und eine Datenbank, sowie Zugriffe auf externe Service.
-```mermaid
-graph LR;
-API{{"`externer Service`"}}
-UI["`Weboberfläche`"]
-Server[[Server]]
-DB[("`Database`")]
-
-subgraph App[Applikation]
-direction TB       
-    UI --- Server
-    Server --- DB
-end
-App -.- API
-```
-
 ## Allgemeine Anforderungen
 Die Weboberfläche ermöglicht die Registrierung und Anmeldung von den einzelnen User. 
 Auf der Weboberfläche gibt es die Möglichkeit nach vorhandenen Fragen zu suchen und deren Diskussionsverlauf individuell anzuschauen.
