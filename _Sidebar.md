@@ -3,7 +3,7 @@
 ## Allgemein
 💡 [Unsere Projektidee](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Projektidee)
 
-🏳️‍🌈 [Glossar](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Glossar) als Übersicht für im Dokument genutztes Vokabular
+🎲 [Glossar](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Glossar) als Übersicht für im Dokument genutztes Vokabular
 
 
 ## Inhaltsbezogen
