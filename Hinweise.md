@@ -1,4 +1,4 @@
-# Hinweise
+# Projekthandbuch
 
 ## Umgang mit Issues
 
