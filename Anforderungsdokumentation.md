@@ -28,7 +28,8 @@ Als weitere Anmeldemöglichkeit wird die Anmeldung mit einer Apple-ID angeboten 
 
 Für Github-User wird die Anmeldeoption über den Github-Account angeboten [[#17](../issues/17)].
 
-Guest-User müssen sich nicht anmelden, um die Seite zu nutzen. Soweit technisch umsetzbar werden User wiedererkannt[[#51](../issues/51].
+Guest-User müssen sich nicht anmelden, um die Seite zu nutzen. 
+Soweit technisch umsetzbar werden User wiedererkannt [[#51](../issues/51)].
 ---
 
 ### Frageerstellung
