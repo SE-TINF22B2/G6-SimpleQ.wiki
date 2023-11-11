@@ -30,6 +30,8 @@ Für Github-User wird die Anmeldeoption über den Github-Account angeboten [[#17
 
 Guest-User müssen sich nicht anmelden, um die Seite zu nutzen. 
 Soweit technisch umsetzbar werden User wiedererkannt [[#51](../issues/51)].
+
+
 ---
 
 ### Frageerstellung
