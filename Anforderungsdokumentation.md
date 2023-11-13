@@ -90,7 +90,7 @@ Jede Antwort die auf eine Frage gegeben wurde, kann von jedem Nutzer mit einem A
 
 ### Aktivitätsstatus
 
-Alle registrierten User haben einen Aktivitätsstatus, welcher beschreibt, wie häufig ein User auf der Plattform ist. Dafür wird die Aktivität auf einen Punktestand abgebildet. Für bestimmte Intervalle gibt es unterschiedliche Medaillen(Bronze, Silber, Gold), die für andere User sichtbar sind. [[#40](../issues/40)]
+Alle registrierten User haben einen Aktivitätsstatus, welcher beschreibt, wie häufig ein User auf der Plattform ist. Dafür wird die Aktivität auf einen Punktestand abgebildet. Für bestimmte Intervalle gibt es unterschiedliche Medaillen(Bronze, Silber, Gold, Platin), die für andere User sichtbar sind. [[#40](../issues/40)]
 
 Der Aktivitätsstatus wird durch das Erstellen und Beantworten von Fragen erhöht. [[#41](../issues/41)] Zusätzlich werden wöchentliche Quests angeboten, durch die der Punktestand erhöht werden kann. [[#34](../issues/34)]
 
