@@ -113,9 +113,31 @@ Jeder User hat ein eigenes Profil. In diesem werden ihm folgende Informationen a
 ## Nicht Funktionale Anforderungen
 
 ### Allgemeine Anforderungen
-
 Kurze Notiz(evtl. für Tom und Joshua):
 - englisch/deutsch
 - starken Fokus auf Sicherheit (Missbrauch der openAI API)
 - Angenehmes Nutzungsgefühl (inkl. keine anstößigen Inhalten => Jugendschutz)
 - verschlüsselte Verbindung
+
+##### Internationalisierung
+Damit ein breites Publikum angesprochen werden kann, soll es möglich sein der Webseite neue Sprachen hinzuzufügen.
+Das Basissprachangebot des Systems soll mindestens eine deutsche und eine englische Sprache umfassen. [[#58](../issues/58)]
+
+##### Sicherheit
+Die Webseite soll über eine sichere Verbindung erreichbar sein. []
+
+## Optionale Anforderungen
+Weitere Anforderungen, die umgesetzt werden können, allerdings nicht für ein erfolgreiches Beenden des Projektes notwendig sind.
+
+##### Anbindung von Simplechat
+Eine SimpleChat-Einbindung ermöglicht mit anderen SimpleQs direkt zu kommunizieren. Simplechat ist ein selbstimplementierter einfacher Messengerdienst.
+
+##### Sichtbarkeit von SimpleQs
+Eine Einstellmöglichkeit erlaubt es dem User die Sichtbarkeit einer SimpleQ einzustellen ("Privat" und "Eingeschränkte Sichtbarkeit").
+
+##### Log von Anmeldeversuchen
+Das System soll den Usern die Möglichkeit bieten vergangene Anmeldeversuche anzuzeigen.[[#57](../issues/57)]
+Die Übersicht soll als Informationsquelle dienen unbefugte Zugriffe auf das Konto zu erkennen und nachvollziehen zu können.
+
+##### Tracking von Usern
+Datenauswertung des Nutzungsverhaltens von Usern [[#53]((../issues/53))]
