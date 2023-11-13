@@ -140,4 +140,4 @@ Das System soll den Usern die Möglichkeit bieten vergangene Anmeldeversuche anz
 Die Übersicht soll als Informationsquelle dienen unbefugte Zugriffe auf das Konto zu erkennen und nachvollziehen zu können.
 
 ##### Tracking von Usern
-Abgelehnt: Datenauswertung des Nutzungsverhaltens von Usern [[#53](../issues/53)]
+Abgelehnt: ~~Datenauswertung des Nutzungsverhaltens von Usern [[#53](../issues/53)]~~
