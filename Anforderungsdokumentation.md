@@ -130,10 +130,10 @@ Die Webseite soll über eine sichere Verbindung erreichbar sein. []
 Weitere Anforderungen, die umgesetzt werden können, allerdings nicht für ein erfolgreiches Beenden des Projektes notwendig sind.
 
 ##### Anbindung von Simplechat
-Eine SimpleChat-Einbindung ermöglicht mit anderen SimpleQs direkt zu kommunizieren. Simplechat ist ein selbstimplementierter einfacher Messengerdienst.
+Eine SimpleChat-Einbindung ermöglicht mit anderen SimpleQs direkt zu kommunizieren. Simplechat ist ein selbstimplementierter einfacher Messengerdienst. [[#30](../issues/30)]
 
 ##### Sichtbarkeit von SimpleQs
-Eine Einstellmöglichkeit erlaubt es dem User die Sichtbarkeit einer SimpleQ einzustellen ("Privat" und "Eingeschränkte Sichtbarkeit").
+~~Eine Einstellmöglichkeit erlaubt es dem User die Sichtbarkeit einer SimpleQ einzustellen ("Privat" und "Eingeschränkte Sichtbarkeit").~~
 
 ##### Log von Anmeldeversuchen
 Das System soll den Usern die Möglichkeit bieten vergangene Anmeldeversuche anzuzeigen.[[#57](../issues/57)]
