@@ -62,6 +62,8 @@ Jedem User sollte es möglich sein nach Fragen zu suchen. Hierfür gibt es die F
 Falls ein registrierter User sich bestimmte Fragen merken möchte, kann dieser Fragen favorisieren. So ist sie jederzeit in einer Liste abgespeichert. Für dieses Feature ist eine Registrierung nötig.
 Jedoch ist die Anzahl der favorisierten Fragen bei einem Normal User begrenzt, während ein Pro User beliebig viele Fragen speichern kann. [[#44](../issues/44)]
 
+Falls der User eine E-Mail adresse hinterlegt hat, kann dieser eine Benachrichtigung Via E-Mail bekommen, falls bei einer favorisierten _/(eigene?)_ Frage eine Antwort hinzugefügt wird. [[#29](../issue/29)]
+
 ### Verlauf von Fragen
 Die Komponente muss selbstgeschriebene Fragen und Antworten dem User seperat anzeigen.
 Hierdurch ist es möglich eigene Texte auf Plausibilität zu prüfen [[#56](../issues/56)]
