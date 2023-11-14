@@ -8,10 +8,23 @@ Hier sind alle Informationen bis ins kleinste Detail dokumentiert, um das Nutzer
 
 <hr/>
 
-<b>Inhaltsverzeichnis</b>
 
-- [Projektidee](Projektidee) `beinhaltet die Projektidee und alle nötigen Informationen.`
-- [Projekthandbuch](Projekthandbuch) `beinhaltet wichtige zu beachtende Informationen im Hinblick auf das Projekt`
-- [Glossar](Glossar) `beinhaltet Begriffe, die für das Verständis unserer Plattform relevant sind.`
-- [Anforderungsdokumentation](Anforderungsdokumentation) `beinhaltet die Anforderungen an die Plattform.`
-- (wird ggf. erweitert)
+## Allgemein
+💡 [Unsere Projektidee](../wiki/Projektidee) 
+> Grundlegenden Informationen zu dem Projekt
+
+📖 [Glossar](../wiki/Glossar) 
+> Übersicht für im Projekt genutztes Vokabular und deren spezifischen Definitionen
+
+
+## Inhaltsbezogen
+🔨 [Anforderungsdokumentation](../wiki/Anforderungsdokumentation)
+> Detaillierte Übersicht der Aufgaben, die unser Projekt macht.
+
+🖼️ [Mockups](../wiki/Mockups)
+> Entwürfe für die geplante Nutzungsoberfläche
+ 
+
+## Projektbezogen
+📚 [Projekthandbuch](../wiki/Projekthandbuch) 
+> Erklärung der Arbeitsweise im Projekt
