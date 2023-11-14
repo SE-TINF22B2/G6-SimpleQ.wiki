@@ -10,6 +10,7 @@
 
 ## Inhaltsbezogen
 🔨 [Anforderungsdokumentation](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Anforderungsdokumentation)
+🖼️ [Mockups](../Mockups)
  
 
 ## Projektbezogen
