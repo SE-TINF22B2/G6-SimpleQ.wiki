@@ -16,11 +16,13 @@ Hier wird beschrieben, wie die GitHub Mechanismen verwendet werden sollen.
 | GitHub Commit Messages           | Englisch |
 | GitHub Issues                    | Deutsch  |
 
+Im Glossar definierte Begriffe werden in Texten _kursiv_ hervorgehoben.
+
 ### GitHub Commit Messages
 
 | Bereich       | Messagetyp         |
 | ------------- | ------------------ |
-| Dokumentation | DOK: \<nachricht\> |
+| Dokumentation | DOC: \<nachricht\> |
 | Frontend      | FE: \<nachricht\>  |
 | Backend       | BE: \<nachricht\>  |
 
@@ -57,10 +59,10 @@ Der Aufbau umfasst eine Weboberfläche, einen Server und eine Datenbank, sowie Z
 
 ```mermaid
 graph LR;
-API{{"`externer Service`"}}
-UI["`Weboberfläche`"]
+API{{"externer Service"}}
+UI["Weboberfläche"]
 Server[[Server]]
-DB[("`Database`")]
+DB[("Datenbank")]
 
 subgraph App[Applikation]
 direction TB
@@ -84,10 +86,10 @@ B2[soll]
 B3[sollte in Zukunft]
 
 C1[" "]
-C2["`<*wem*> die Möglichkeit bieten`"]
+C2["<*wem*> die Möglichkeit bieten"]
 C3["fähig sein"]
 
-D1["`<*Was zu tun*>`"]
+D1["<*Was zu tun*>"]
 N1(" ")
 N2(" ")
 

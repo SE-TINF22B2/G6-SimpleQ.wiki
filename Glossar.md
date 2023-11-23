@@ -1,21 +1,22 @@
-> ``User`` sind die registrierten und unregistrierten Benutzer der Plattformen, die aktiv an der Plattform teilnehmen.<br>
-    ``Guest User`` sind unregistrierte User<br>
-    ``Normal User`` sind registrierte User<br>
-    ``Pro User`` sind registrierte User in der Premiumvariante
+| Vokabel              | Bedeutung                                                                                                                                                        |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `User`               | sind die registrierten und unregistrierten Benutzer der Plattformen, die aktiv an der Plattform teilnehmen.                                                      |
+| `Guest User`         | unregistrierte User                                                                                                                                              |
+| `Normal User`        | registrierte User                                                                                                                                                |
+| `Pro User`           | registrierte User in der Premiumvariante                                                                                                                         |
+| `registrierter User` | ein Normal User oder ein Pro User                                                                                                                                |
+| ---                  | ---                                                                                                                                                              |
+| `SimpleQ`            | Vom User gestellte Frage mit den Antworten                                                                                                                       |
+| `SimpleTrust`        | Punkte, die die Bewertung (Expertenstatus) eines einzelnen Users anzeigen. (Berechnung derzeit noch ungewiss)                                                    |
+| `SimpleScore`        | Maß für die Aktivität eines `Registered User`                                                                                                                    |
+| ---                  | ---                                                                                                                                                              |
+| `Kontenmodell`       | Beschreibung, welche Produktvariante der `User` nutzt.                                                                                                           |
+| `Tag`                | verleiht die Möglichkeit einer Frage einer bestimmte Kategorie zuzuordnen                                                                                        |
+| `Like/Dislike`       | Bewertung von Fragen und Antworten, Sie können positiv mit einem Daumen nach oben 👍(Like) oder negativ mit einem Daumen nach unten 👎(Dislike) bewertet werden. |
 
-> ``registrierter User`` ein Normal User oder ein Pro User
+## Veraltet
 
-> ``SimpleQ`` ist eine von einem User gestellte Frage mit den Antworten
-
-> ``SimpleTrust`` Punkte, die die Bewertung (Expertenstatus) eines einzelnen Users anzeigen. (Berechnung derzeit noch ungewiss)
-
-> ``SimpleScore`` ist ein Maß für die Aktivität eines ``Registered User`` oder ``Pro User`` 
-
-> ``Kontenmodell`` Beschreibung, welche Produktvariante der ``User`` nutzt.
-
-> ``AutoA`` ist eine von einer externen Schnittstelle automatisch generierten Antwort.
-> ``UserA`` ist eine von einem ``Registered User`` oder ``Pro User`` erstellte Antwort.
-
-> ``Tag`` verleiht die Möglickhkeit einer Frage in eine bestimmte Kategorie zuordnen
-
-> ``Like/Dislike`` Fragen und Antworten können positiv mit einem Daumen nach oben 👍(Like) und negativ mit einem Daumen nach unten 👎(Dislike) bewertet werden.
+| Vokabel | Bedeutung                                                                  |
+| ------- | -------------------------------------------------------------------------- |
+| `AutoA` | ist eine von einer externen Schnittstelle automatisch generierten Antwort. |
+| `UserA` | ist eine von einem `Registered User` oder `Pro User` erstellte Antwort.    |
