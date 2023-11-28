@@ -3,7 +3,7 @@ Die Details werden explizit in den Arbeitspaketen definiert, die Bilder dienen a
 
 # Navigation
 
-![image](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/116595379/56e885a7-c69d-4079-ab10-158a938e16e8)
+![image](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/116595379/fe55e832-33b2-48a0-bee6-fc38211cf246)
 
 # Main Prototype Light
 
