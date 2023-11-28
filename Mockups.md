@@ -1,6 +1,10 @@
 Diese Wikiseite soll als Übersicht und Entwurf für die geplante Weboberfläche bieten.
 Die Details werden explizit in den Arbeitspaketen definiert, die Bilder dienen als Referenz.
 
+# Navigation
+
+![image](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/116595379/56e885a7-c69d-4079-ab10-158a938e16e8)
+
 # Main Prototype Light
 
 ![Dashboard Layout Prototype (1)-3](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/116595379/987d8c63-3c41-4515-88cf-673ce93aeab2)
