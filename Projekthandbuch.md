@@ -37,7 +37,8 @@ grob im Anforderungsdokument -> genauer im Issue mit Abnahmekriterien -> Arbeits
 Wöchentliche Statusreports zu dem Projekt werden in den Diskussions unter [_Statusreports_](https://github.com/SE-TINF22B2/G6-SimpleQ/discussions/categories/statusberichte) veröffentlicht.
 
 ### Arbeitszeiterfassung
-Jeder Projektteilnehmer schreibt seine Zeiten in einer Tabelle an.
+Für die Erfassung von einer Gesamtarbeitszeit werden die individuellen Zeiten gemessen und in die im Projekt bereitgestellte Tabelle eingetragen.
+Hierbei werden die Zeiten je Thema je Person aufgeteilt. Die Summierung der Zeiten soll von der Tabelle in Gesamtzeiten übertragen werden.
 
 ---
 
