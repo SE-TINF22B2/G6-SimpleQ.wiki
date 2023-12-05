@@ -36,6 +36,9 @@ grob im Anforderungsdokument -> genauer im Issue mit Abnahmekriterien -> Arbeits
 
 Wöchentliche Statusreports zu dem Projekt werden in den Diskussions unter [_Statusreports_](https://github.com/SE-TINF22B2/G6-SimpleQ/discussions/categories/statusberichte) veröffentlicht.
 
+### Arbeitszeiterfassung
+Jeder Projektteilnehmer schreibt seine Zeiten in einer Tabelle an.
+
 ---
 
 ### Projektteilnehmer:
