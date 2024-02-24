@@ -115,7 +115,7 @@ Jeder User hat ein eigenes Profil. In diesem werden ihm folgende Informationen a
 
 Ein User kann sich in einer der 3 Stufen des Produktes befinden (unangemeldet, angemeldet, premium).
 Hierbei soll der User jederzeit die Möglichkeit haben sein Benutzerprofil zu upgraden.
-Dabei soll sich ein unangemeldeter Nutzer registrieren können und dabei ein Benutzeraccount angelegt werden, in dem die bislang noch zwischengespeicherten Fragen persistiert werden können.
+Dabei soll sich ein unangemeldeter Nutzer registrieren können und dabei ein Benutzeraccount angelegt werden.
 Außerdem soll es für einen angemeldeten User möglich sein, seinen Benutzeraccount in einen Premiumaccount upzugraden. [[#61](../issues/61)]
 
 ---
