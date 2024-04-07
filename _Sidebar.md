@@ -13,6 +13,7 @@
 
 🖼️ [Mockups](../wiki/Mockups)
  
+🧱 [Technologiediskussion](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Technologiediskussion) Festlegung der verwendeten Technologien
 
 ## Projektbezogen
 📚 [Projekthandbuch](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Projekthandbuch) erklärt die Arbeitsweise in diesem Projekt
