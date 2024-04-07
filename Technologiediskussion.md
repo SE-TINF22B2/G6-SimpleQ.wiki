@@ -8,7 +8,7 @@ Zur Auswahl standen folgende Technologien:
 - Angular
 - Plain HTML
 
-**Begründung:**
+**Begründung:**<br>
 _VueJS_ und _Angular_ wurden bereits noch nicht verwendet.
 Aufgrund fehlender Kenntnis mit dieser Technologie würde eine Einarbeitung in einem nicht angemessenen Verhältnis stehen.
 
@@ -18,7 +18,7 @@ Mithilfe von Bibliotheken und Frameworks kann der Aufwand deutlich reduziert wer
 Für _React_ sind bereits Kompetenzen vorhanden, die eine Entwicklung beschleunigen würden.
 Durch die Nutzung der Komponentenstruktur _Atomic Design_ kann eine saubere Strukturierung und schnelle Entwicklung ermöglicht werden.
 
-**Entscheidung:**
+**Entscheidung:**<br>
 React
 
 ## Backend
@@ -31,7 +31,7 @@ Zur näheren Auswahl standen folgende Technologien:
 Andere Technologieframeworks wie Go, Ruby, PHP, Rust und Flask werden aufgrund fehlender Kenntnis der Technologie nicht weiter betrachtet.
 Eine Einarbeitung in diese Technologien steht nicht in einem sinnvollen Verhältnis zur Entwicklungsarbeit mit anderen Technologien.
 
-**Begründung:**
+**Begründung:**<br>
 Spring Boot: 
 - Kaum Erfahrung 
 - Ist für große Anwendungen geeignet
@@ -48,7 +48,7 @@ Deno:
 - Weniger Kentnisse in der Gruppe
 - Kleinere Community, wodurch evtl. Fragen nicht gelöst werden können.
 
-**Entscheidung:**
+**Entscheidung:**<br>
  _NodeJS_ mit _TypeScript_, da bereits Erfahrung in dem Bereich vorhanden ist und ein Typsystem für ein besseren.
 
 <!--
@@ -57,14 +57,14 @@ Zur näheren Auswahl stand:
 - Ory
 - eigene Implementierung
 
-**Begründung**
+**Begründung**<br>
 _Ory_ ist open source und eine fertige Lösung für einen IDP.
 Der IDP wurde bereits erfolgreich eingesetzt, wodurch bereits die Kompetenz voranden ist.
 
 Durch die  Auslagerung der Logik wird Entwicklungsaufwand eingespart. 
 Eine eigene Entwicklung birgt das Risiko für fehlerhafte Implementierungen.
 
-**Entscheidung**
+**Entscheidung**<br>
 Ory
 -->
 
@@ -80,7 +80,7 @@ Zur Auswahl standen:
 - MariaDB, 
 - IBM Db2
 
-**Begründung**
+**Begründung**<br>
 _SAP HANA_,  _Oracle_, _Microsoft SQL Server_ und _IBM DB2_ wurden noch nicht verwendet und sind aufgrund der Lizenzen und der Kosten nicht für das Projekt geeignet.
 
 _MongoDB_ ist eine NO-SQL Datenbank.
@@ -112,6 +112,6 @@ _PostgreSQL_
 - schwerer aufzusetzen
 - für komplexe und schreibintensive Abfragen besser geeignet
 
-**Entscheidung**
+**Entscheidung**<br>
 MariaDB:
 MySQL und MariaDB sind als Datenbank am Besten geeignet. In dem Vergleich stellt sich MariaDB ein wenig besser dar.
