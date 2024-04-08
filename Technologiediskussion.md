@@ -115,3 +115,14 @@ _PostgreSQL_
 **Entscheidung**<br>
 MariaDB:
 MySQL und MariaDB sind als Datenbank am Besten geeignet. In dem Vergleich stellt sich MariaDB ein wenig besser dar.
+
+## ORM
+
+**Begründung**<br>
+Entwicklungsfreundlichkeit und Sicherheit
+z.B. SQL Injection
+
+_Prisma_ wurde bereits verwendet und kein großer Unterschied zu anderen Alternativen.
+
+**Entscheidung**<br>
+Prisma
