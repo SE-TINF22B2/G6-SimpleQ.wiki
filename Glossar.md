@@ -13,6 +13,13 @@
 | `Kontenmodell`       | Beschreibung, welche Produktvariante der `User` nutzt.                                                                                                           |
 | `Tag`                | verleiht die Möglichkeit einer Frage einer bestimmte Kategorie zuzuordnen                                                                                        |
 | `Like/Dislike`       | Bewertung von Fragen und Antworten, Sie können positiv mit einem Daumen nach oben 👍(Like) oder negativ mit einem Daumen nach unten 👎(Dislike) bewertet werden. |
+| ---                  | ----- |
+| Diskussionen | Sonderform von Fragen über ein Thema |
+|_ROLLEN_ in Diskussionen | |
+| Admin | Global auf SimpleQ |
+| Fragensteller | Hat eine vollständige Administrationsfähigkeit der Diskussion |
+| Moderator | Ist ein priviligierter User für eine Diskussion und kann Antworten von Users verwalten, Timeouts setzen |
+| User | Ist ein Teilnehmer in der Diskussion, der Antworten stellen kann |
 
 ## Veraltet
 
