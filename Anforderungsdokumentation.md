@@ -89,6 +89,12 @@ Folgende externe Schnittstellen sind geplant:
 
 Falls die gestellte Frage einem User gefällt kann die Frage mit einem "Like" oder "Dislike" bewertet werden. [[#42](../issues/42)]
 
+
+Antworten haben einen Index, der für jede Antwort inkrementiert wird.
+Antworten können auf andere Antworten der Frage/Diskussion verweisen. Der Verweis wird besonders hervorgehoben.
+Der Index gilt als Anker, um auf diese Antwort referenzieren zu können.
+Über eine Schaltfläche kann ein Link zu dieser Antwort mit dem Index in die Zwischenablage gespeichert werden.
+
 ---
 
 ### Expertensystem
@@ -117,6 +123,24 @@ Ein User kann sich in einer der 3 Stufen des Produktes befinden (unangemeldet, a
 Hierbei soll der User jederzeit die Möglichkeit haben sein Benutzerprofil zu upgraden.
 Dabei soll sich ein unangemeldeter Nutzer registrieren können und dabei ein Benutzeraccount angelegt werden.
 Außerdem soll es für einen angemeldeten User möglich sein, seinen Benutzeraccount in einen Premiumaccount upzugraden. [[#61](../issues/61)]
+
+## Diskussionen
+Das System soll Diskussionen ermöglichen, die gesondert aufgeführt werden. 
+Der Person, die die Diskussion erstellt hat, wird ermöglicht Personen für die Moderation zu ernennen und zu degradieren, sowie selbst die Funktion der Moderation zu übernehmen.
+Der Moderation wird es ermöglicht Fragen von Usern zu löschen, sowie die User temporär oder permanent von der Diskussion auszuschließen.
+
+Wird eine Antwort gelöscht wird der Inhalt entfernt und die Nachricht als gelöscht markiert.
+
+Diskussionen können öffentlich oder privat sein. 
+Öffentliche Diskussionen werden in einem seperaten Fenster gelistet und können über die Fragensuche gefunden werden. Die Suche hat eine Schaltfläche, mit der Diskussionen in die Suche einbezogen oder ausgeschlossen werden können.
+Auf private Diskussionen kann jeder zugreifen, der den Link auf die Frage besitzt. Gespeichert wird der Zugriff auf die Diskussionen in den Favoriten.
+
+Eine Frage kann jederzeit in eine Diskussion umgewandelt werden, eine Rückumwandlung in eine Frage ist anschließend nicht mehr möglich.
+
+Guest User können keine Diskussionen erstellen.
+
+Eine KI-Antwort kann auf Basis der Beschreibung der Diskussion erstellt werden.
+Die Antwort kann von dem Erstellenden bei der Erstellung angefordert werden.
 
 ---
 
