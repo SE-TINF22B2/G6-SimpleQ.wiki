@@ -91,9 +91,9 @@ Falls die gestellte Frage einem User gefällt kann die Frage mit einem "Like" od
 
 
 Antworten haben einen Index, der für jede Antwort inkrementiert wird.
-Antworten können auf andere Antworten der Frage/Diskussion verweisen. Der Verweis wird besonders hervorgehoben.
+Antworten können auf andere Antworten der Frage/Diskussion verweisen. Der Verweis wird besonders hervorgehoben. [[#117](../issues/117)]
 Der Index gilt als Anker, um auf diese Antwort referenzieren zu können.
-Über eine Schaltfläche kann ein Link zu dieser Antwort mit dem Index in die Zwischenablage gespeichert werden.
+Über eine Schaltfläche kann ein Link zu dieser Antwort mit dem Index in die Zwischenablage gespeichert werden. [[#118](../issues/118)]
 
 ---
 
@@ -125,22 +125,24 @@ Dabei soll sich ein unangemeldeter Nutzer registrieren können und dabei ein Ben
 Außerdem soll es für einen angemeldeten User möglich sein, seinen Benutzeraccount in einen Premiumaccount upzugraden. [[#61](../issues/61)]
 
 ## Diskussionen
-Das System soll Diskussionen ermöglichen, die gesondert aufgeführt werden. 
+Das System soll Diskussionen ermöglichen, die gesondert aufgeführt werden. [[#111](../issues/111)]
 Der Person, die die Diskussion erstellt hat, wird ermöglicht Personen für die Moderation zu ernennen und zu degradieren, sowie selbst die Funktion der Moderation zu übernehmen.
-Der Moderation wird es ermöglicht Fragen von Usern zu löschen, sowie die User temporär oder permanent von der Diskussion auszuschließen.
+Der Moderation wird es ermöglicht Fragen von Usern zu löschen, sowie die User temporär oder permanent von der Diskussion auszuschließen. [[#112](../issues/112)]
 
-Wird eine Antwort gelöscht wird der Inhalt entfernt und die Nachricht als gelöscht markiert.
+Wird eine Antwort gelöscht wird der Inhalt entfernt und die Nachricht als gelöscht markiert. [[#113](../issues/113)]
 
-Diskussionen können öffentlich oder privat sein. 
+Diskussionen können öffentlich oder privat sein. [[#111](../issues/111)]
 Öffentliche Diskussionen werden in einem seperaten Fenster gelistet und können über die Fragensuche gefunden werden. Die Suche hat eine Schaltfläche, mit der Diskussionen in die Suche einbezogen oder ausgeschlossen werden können.
 Auf private Diskussionen kann jeder zugreifen, der den Link auf die Frage besitzt. Gespeichert wird der Zugriff auf die Diskussionen in den Favoriten.
+[[#111](../issues/111)]
 
-Eine Frage kann jederzeit in eine Diskussion umgewandelt werden, eine Rückumwandlung in eine Frage ist anschließend nicht mehr möglich.
+Eine Frage kann jederzeit in eine Diskussion umgewandelt werden, eine Rückumwandlung in eine Frage ist anschließend nicht mehr möglich. [[#114](../issues/114)]
 
-Guest User können keine Diskussionen erstellen.
+Guest User können keine Diskussionen erstellen. [[#116](../issues/116)]
 
-Eine KI-Antwort kann auf Basis der Beschreibung der Diskussion erstellt werden.
+Eine KI-Antwort kann auf Basis der Beschreibung der Diskussion erstellt werden. 
 Die Antwort kann von dem Erstellenden bei der Erstellung angefordert werden.
+[[#118](../issues/118)]
 
 ---
 
