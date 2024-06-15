@@ -15,6 +15,6 @@ Zugriffe auf die Datenbank sind in den Services in dem Ordner /database implemen
 Die externe API (WolframAlpha und GPT) wird über die Komponenten in ExternalAPI angesprochen.
 Anfragen aus dem Frontend werden über die Sicherungsschicht abgefangen und an die jeweiligen Services weitergegeben.
 ## Frontend
-![FrontendOverview](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/95375836/732f6065-8424-4f0c-a6ce-33d32dfc1fc6)
+![FrontendOverview](https://github.com/SE-TINF22B2/G6-SimpleQ/assets/95375836/cd49d371-db9b-4686-b8dc-6ddd7e67d4b8)
 
 
