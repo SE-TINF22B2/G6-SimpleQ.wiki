@@ -12,6 +12,8 @@
 🔨 [Anforderungsdokumentation](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Anforderungsdokumentation)
 
 🖼️ [Mockups](../wiki/Mockups)
+
+📐 [Architektur](../wiki/Architektur)
  
 🧱 [Technologiediskussion](https://github.com/SE-TINF22B2/G6-SimpleQ/wiki/Technologiediskussion) <!--Festlegung der verwendeten Technologien-->
 
